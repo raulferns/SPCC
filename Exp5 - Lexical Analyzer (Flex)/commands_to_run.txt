@@ -1,0 +1,8 @@
+Step 1: Generate C file
+flex lexer.l
+
+Step 2: Compile
+gcc lex.yy.c -o lexer
+
+Step 3: Run
+./lexer input.c

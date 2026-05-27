@@ -1,0 +1,6 @@
+File Analysis Result
+
+Number of lines : 14
+Number of blank spaces : 50
+Number of capital letters : 3
+Number of small letters : 84

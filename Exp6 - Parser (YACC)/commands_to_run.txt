@@ -1,0 +1,15 @@
+Compile Commands
+yacc -d parse.y
+
+lex scan.l
+
+gcc y.tab.c lex.yy.c -ll
+
+./a.out
+
+Sample Input
+valid
+x = 10 - 2 * 3
+
+invalid
+a = + 5 3

@@ -1,0 +1,16 @@
+Compile and Run
+yacc -d calc.y
+
+lex calc.l
+
+gcc lex.yy.c y.tab.c -o calc
+
+./calc
+
+Input:
+
+5 + 3 * 2
+
+Output:
+
+Result = 11

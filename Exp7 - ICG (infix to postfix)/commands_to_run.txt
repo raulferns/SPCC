@@ -1,0 +1,15 @@
+Compile and Run Commands
+yacc -d parser.y
+
+lex lex.l
+
+gcc lex.yy.c y.tab.c -o output
+
+./output
+
+
+Input:
+(A+B)*C
+
+Output:
+A B + C *
